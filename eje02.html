@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>TechNova - Servicios Digitales</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        /* Menú de navegación fijo */
+        header {
+            background-color: #1a252f;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            text-align: center;
+        }
+        header a {
+            color: white;
+            text-decoration: none;
+            margin: 0 8px;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+        header a:hover {
+            color: #3498db;
+        }
+
+        /* Estilos de secciones */
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            border-bottom: 1px solid #ddd;
+        }
+        h2 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* Inicio */
+        #inicio {
+            background-color: #3498db;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            border-bottom: none;
+            max-width: 100%;
+        }
+        #inicio h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        /* Cajas de información */
+        .info-box {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        /* Grid para Tarjetas */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-align: center;
+            border-top: 4px solid #3498db;
+        }
+
+        /* Estilos del Formulario */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        input, textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1em;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        /* Novedad: Estilos para el Acordeón de FAQ y Precios */
+        details {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            border-left: 4px solid #3498db;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        summary {
+            font-weight: bold;
+            cursor: pointer;
+            outline: none;
+        }
+        .precio-destacado {
+            font-size: 2em;
+            color: #2c3e50;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Menú de Navegación Completo -->
+    <header>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#descripcion">Nosotros</a>
+            <a href="#portafolio">Portafolio</a>
+            <a href="#precios">Precios</a>
+            <a href="#noticias">Noticias</a>
+            <a href="#recursos">Recursos</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- 1. Inicio -->
+    <section id="inicio">
+        <h1>TechNova Servicios</h1>
+        <p>Soluciones integrales para el mundo digital moderno.</p>
+    </section>
+
+    <!-- 2. Descripción -->
+    <section id="descripcion">
+        <h2>¿Qué hacemos?</h2>
+        <div class="info-box">
+            <p>En <strong>TechNova</strong> somos especialistas en potenciar la infraestructura tecnológica de nuestros clientes. Ofrecemos una amplia gama de servicios que incluyen la administración avanzada de servidores dedicados, diseño e implementación de sistemas de bases de datos relacionales, y servicios de edición y postproducción audiovisual.</p>
+        </div>
+    </section>
+
+    <!-- 3. Portafolio -->
+    <section id="portafolio">
+        <h2>Nuestro Portafolio</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Sistemas de Gestión CRUD</h3>
+                <p>Desarrollo de aplicaciones robustas para la gestión de datos utilizando Java y MySQL para entornos empresariales.</p>
+            </div>
+            <div class="card">
+                <h3>Edición y Postproducción</h3>
+                <p>Creación de videos corporativos en Adobe Premiere Pro, optimizando flujos de trabajo desde el panel de Propiedades.</p>
+            </div>
+            <div class="card">
+                <h3>Administración de Servidores</h3>
+                <p>Configuración de servidores de alto rendimiento, gestión de mods y modificación de tablas de loot con herramientas especializadas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Testimonios (Opcional agruparlo cerca del portafolio) -->
+    <section id="testimonios">
+        <h2>Lo que dicen nuestros clientes</h2>
+        <div class="grid-container">
+            <div class="card">
+                <p>"La integración de bases de datos nos ahorró horas de trabajo manual cada semana. Excelente servicio."</p>
+                <p><strong>- Gerente de Operaciones</strong></p>
+            </div>
+            <div class="card">
+                <p>"Sus servicios de configuración de servidores son top. Mantienen nuestra comunidad estable y libre de lag."</p>
+                <p><strong>- Admin de Comunidad Gaming</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Página de Precios -->
+    <section id="precios">
+        <h2>Planes y Precios</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Plan Base de Datos</h3>
+                <p>Mantenimiento y optimización.</p>
+                <div class="precio-destacado">$150/mes</div>
+                <p>Soporte 8/5</p>
+            </div>
+            <div class="card">
+                <h3>Plan Audiovisual</h3>
+                <p>Edición de 4 videos al mes.</p>
+                <div class="precio-destacado">$300/mes</div>
+                <p>Corrección de color incluida</p>
+            </div>
+            <div class="card">
+                <h3>Plan Servidores</h3>
+                <p>Administración total 24/7.</p>
+                <div class="precio-destacado">$200/mes</div>
+                <p>Gestión de mods y respaldos</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Noticias / Blog -->
+    <section id="noticias">
+        <h2>Últimas Noticias</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>Actualizaciones de Seguridad en Java</h3>
+                <p>Descubre cómo las últimas versiones mejoran la protección de datos en operaciones CRUD.</p>
+            </div>
+            <div class="card">
+                <h3>Tendencias en Postproducción</h3>
+                <p>Cómo estructurar tus proyectos de Premiere Pro para entregas más rápidas y eficientes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Recursos -->
+    <section id="recursos">
+        <h2>Recursos Gratuitos</h2>
+        <div class="info-box">
+            <ul>
+                <li><a href="#recursos">Guía rápida: Conexión de NetBeans con MySQL (PDF)</a></li>
+                <li><a href="#recursos">Plantilla de atajos de teclado para Premiere Pro</a></li>
+                <li><a href="#recursos">Manual de balanceo de Loot para servidores (PDF)</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 8. Preguntas Frecuentes (FAQ) -->
+    <section id="faq">
+        <h2>Preguntas Frecuentes</h2>
+        <details>
+            <summary>¿Qué lenguajes utilizan para el desarrollo de software?</summary>
+            <p>Principalmente trabajamos con entornos estructurados basados en Java, integrados con bases de datos MySQL para garantizar solidez corporativa.</p>
+        </details>
+        <details>
+            <summary>¿Incluyen corrección de color en la edición de video?</summary>
+            <p>Sí, todos nuestros planes audiovisuales incluyen nivelación de audio y corrección de color avanzada mediante Lumetri.</p>
+        </details>
+        <details>
+            <summary>¿Cuánto tardan en configurar un servidor dedicado?</summary>
+            <p>Depende de la complejidad y la cantidad de mods requeridos, pero generalmente el despliegue inicial toma entre 24 y 48 horas.</p>
+        </details>
+    </section>
+
+    <!-- 9. Contacto -->
+    <section id="contacto">
+        <h2>Contacto Rápido</h2>
+        <div class="info-box">
+            <p><strong>📍 Dirección:</strong> Centro Empresarial, Oficina 402, Durán, Ecuador</p>
+            <p><strong>📞 Teléfono:</strong> (04) 212-3456</p>
+            <p><strong>✉️ Correo Electrónico:</strong> hola@technovaservicios.com</p>
+        </div>
+    </section>
+
+    <!-- 10. Formulario -->
+    <section id="formulario">
+        <h2>Envíanos un Mensaje</h2>
+        <div class="info-box">
+            <form action="#" method="get">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+                
+                <label for="mensaje">¿En qué podemos ayudarte?</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta aquí..." required></textarea>
+                
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+</body>
+</html>
